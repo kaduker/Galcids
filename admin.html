@@ -1,0 +1,268 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Painel Administrativo | Galcid's Lanches</title>
+
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<link rel="stylesheet" href="css/styles.css">
+<link rel="stylesheet" href="css/admin.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍔</text></svg>">
+</head>
+<body class="admin-body">
+
+<div class="admin-layout">
+
+  <!-- ===================== SIDEBAR ===================== -->
+  <aside class="admin-sidebar" id="adminSidebar">
+    <div class="admin-logo">
+      <div class="logo-badge">G</div>
+      <div>
+        <strong>Galcid's Lanches</strong>
+        <span>PAINEL ADMIN</span>
+      </div>
+    </div>
+
+    <nav class="admin-nav">
+      <a class="admin-nav-item active" data-view="dashboard"><i class="fa-solid fa-chart-line"></i> Dashboard</a>
+      <a class="admin-nav-item" data-view="products"><i class="fa-solid fa-burger"></i> Produtos</a>
+      <a class="admin-nav-item" data-view="orders"><i class="fa-solid fa-receipt"></i> Pedidos</a>
+      <a class="admin-nav-item" data-view="promotions"><i class="fa-solid fa-tags"></i> Promoções</a>
+      <a class="admin-nav-item" data-view="settings"><i class="fa-solid fa-gear"></i> Configurações</a>
+    </nav>
+
+    <div class="admin-sidebar-footer">
+      <a href="index.html"><i class="fa-solid fa-arrow-left"></i> Voltar ao site</a>
+    </div>
+  </aside>
+
+  <!-- ===================== MAIN ===================== -->
+  <main class="admin-main">
+    <div class="admin-topbar">
+      <button class="admin-mobile-toggle" id="adminMobileToggle"><i class="fa-solid fa-bars"></i></button>
+      <div>
+        <h1 id="viewTitle">Dashboard</h1>
+        <p id="viewSubtitle">Visão geral do desempenho da Galcid's Lanches</p>
+      </div>
+    </div>
+
+    <div class="banner-note">
+      <i class="fa-solid fa-circle-info"></i>
+      <span>Este é um painel administrativo <strong>demonstrativo (front-end)</strong>. Todas as alterações são salvas localmente no seu navegador (localStorage) e refletem automaticamente no site — produtos editados aqui aparecem no cardápio em tempo real. Para uso em produção com múltiplos usuários, é necessário um backend com autenticação.</span>
+    </div>
+
+    <!-- ---------- DASHBOARD ---------- -->
+    <section class="admin-view active" id="view-dashboard">
+      <div class="stat-cards">
+        <div class="stat-card">
+          <div class="icon blue"><i class="fa-solid fa-receipt"></i></div>
+          <strong id="statOrdersToday">0</strong>
+          <span class="label">Pedidos hoje</span>
+        </div>
+        <div class="stat-card">
+          <div class="icon green"><i class="fa-solid fa-sack-dollar"></i></div>
+          <strong id="statRevenueToday">R$ 0,00</strong>
+          <span class="label">Faturamento hoje</span>
+        </div>
+        <div class="stat-card">
+          <div class="icon gold"><i class="fa-solid fa-ticket"></i></div>
+          <strong id="statAvgTicket">R$ 0,00</strong>
+          <span class="label">Ticket médio hoje</span>
+        </div>
+        <div class="stat-card">
+          <div class="icon red"><i class="fa-solid fa-users"></i></div>
+          <strong id="statCustomers">0</strong>
+          <span class="label">Clientes únicos</span>
+        </div>
+      </div>
+
+      <div class="admin-panels-grid">
+        <div class="admin-card">
+          <h3><i class="fa-solid fa-clock-rotate-left"></i> Pedidos recentes</h3>
+          <div id="recentOrdersTable"></div>
+        </div>
+        <div class="admin-card">
+          <h3><i class="fa-solid fa-ranking-star"></i> Produtos mais vendidos</h3>
+          <div id="topProductsRank"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- PRODUTOS ---------- -->
+    <section class="admin-view" id="view-products">
+      <div class="admin-toolbar">
+        <div class="admin-search">
+          <i class="fa-solid fa-magnifying-glass"></i>
+          <input type="text" id="adminProductSearch" placeholder="Buscar produto...">
+        </div>
+        <select class="admin-select" id="adminCategoryFilter"></select>
+        <button class="btn btn-blue btn-sm" id="addProductBtn"><i class="fa-solid fa-plus"></i> Novo produto</button>
+      </div>
+
+      <div class="admin-table-wrap">
+        <div class="admin-table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr><th>Produto</th><th>Categoria</th><th>Preço</th><th>Badge</th><th>Disponível</th><th>Ações</th></tr>
+            </thead>
+            <tbody id="productsTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- PEDIDOS ---------- -->
+    <section class="admin-view" id="view-orders">
+      <div class="admin-toolbar">
+        <p style="color:var(--ink-soft);font-size:0.88rem;">Pedidos enviados pelo checkout do site aparecem aqui automaticamente.</p>
+        <div style="display:flex;gap:10px;">
+          <button class="btn btn-outline btn-sm" id="seedOrdersBtn"><i class="fa-solid fa-wand-magic-sparkles"></i> Gerar pedidos de exemplo</button>
+          <button class="btn btn-outline btn-sm" id="clearOrdersBtn" style="color:var(--red);border-color:var(--red);">Limpar pedidos</button>
+        </div>
+      </div>
+
+      <div class="admin-table-wrap">
+        <div class="admin-table-scroll">
+          <table class="admin-table">
+            <thead>
+              <tr><th>Pedido</th><th>Cliente</th><th>Itens</th><th>Total</th><th>Pagamento</th><th>Data</th><th>Status</th></tr>
+            </thead>
+            <tbody id="ordersTableBody"></tbody>
+          </table>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- PROMOÇÕES ---------- -->
+    <section class="admin-view" id="view-promotions">
+      <div class="admin-panels-grid">
+        <div class="admin-card">
+          <h3><i class="fa-solid fa-tags"></i> Cupons ativos</h3>
+          <div id="couponsList"></div>
+        </div>
+        <div class="admin-card">
+          <h3><i class="fa-solid fa-plus"></i> Novo cupom</h3>
+          <form id="couponForm">
+            <div class="form-group">
+              <label class="field-label">Código do cupom</label>
+              <input type="text" id="cp_code" placeholder="Ex: GALCID15" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);text-transform:uppercase;">
+            </div>
+            <div class="form-group">
+              <label class="field-label">Tipo de desconto</label>
+              <select id="cp_type" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);">
+                <option value="percent">Percentual (%)</option>
+                <option value="fixed">Valor fixo (R$)</option>
+              </select>
+            </div>
+            <div class="form-group">
+              <label class="field-label">Valor</label>
+              <input type="number" step="0.01" id="cp_value" placeholder="Ex: 10" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);">
+            </div>
+            <div class="form-group">
+              <label class="field-label">Descrição (opcional)</label>
+              <input type="text" id="cp_label" placeholder="Ex: 15% de desconto" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);">
+            </div>
+            <button type="submit" class="btn btn-blue btn-block">Salvar cupom</button>
+          </form>
+        </div>
+      </div>
+    </section>
+
+    <!-- ---------- CONFIGURAÇÕES ---------- -->
+    <section class="admin-view" id="view-settings">
+      <form id="settingsForm">
+        <div class="settings-grid">
+          <div class="admin-card">
+            <h3><i class="fa-solid fa-truck-fast"></i> Entrega e contato</h3>
+            <div class="form-group">
+              <label class="field-label">Taxa de entrega (R$)</label>
+              <input type="number" step="0.01" id="st_deliveryFee" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);">
+            </div>
+            <div class="form-group">
+              <label class="field-label">Frete grátis a partir de (R$)</label>
+              <input type="number" step="0.01" id="st_freeThreshold" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);">
+            </div>
+            <div class="form-group">
+              <label class="field-label">Número do WhatsApp (DDI+DDD+número, só dígitos)</label>
+              <input type="text" id="st_whatsapp" placeholder="5567999999999" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);">
+            </div>
+            <div class="form-group">
+              <label class="field-label">Telefone exibido no site</label>
+              <input type="text" id="st_phoneDisplay" placeholder="(67) 99999-9999" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);">
+            </div>
+            <div class="form-group">
+              <label class="field-label">Chave Pix (CPF, CNPJ, telefone, e-mail ou chave aleatória)</label>
+              <input type="text" id="st_pixKey" placeholder="67999999999" style="width:100%;padding:11px 14px;border-radius:10px;border:2px solid var(--gray-border);">
+              <span style="font-size:0.76rem;color:var(--ink-soft);display:block;margin-top:6px;">Usada para gerar o QR Code de pagamento Pix exibido no checkout.</span>
+            </div>
+          </div>
+
+          <div class="admin-card">
+            <h3><i class="fa-solid fa-clock"></i> Horário de funcionamento</h3>
+            <div id="hoursEditor"></div>
+          </div>
+        </div>
+        <button type="submit" class="btn btn-primary" style="margin-top:8px;"><i class="fa-solid fa-floppy-disk"></i> Salvar configurações</button>
+      </form>
+    </section>
+  </main>
+</div>
+
+<!-- Modal de produto -->
+<div class="admin-modal-overlay" id="productFormOverlay">
+  <div class="admin-modal">
+    <h3 id="productModalTitle">Novo produto</h3>
+    <form id="productForm">
+      <img class="img-preview" id="pf_preview" src="" alt="Pré-visualização">
+      <div class="form-grid">
+        <div class="form-group full">
+          <label class="field-label">Nome do produto</label>
+          <input type="text" id="pf_name" required>
+        </div>
+        <div class="form-group">
+          <label class="field-label">Categoria</label>
+          <select id="pf_category"></select>
+        </div>
+        <div class="form-group">
+          <label class="field-label">Preço (R$)</label>
+          <input type="number" step="0.01" id="pf_price" required>
+        </div>
+        <div class="form-group full">
+          <label class="field-label">Descrição</label>
+          <textarea id="pf_desc" rows="2"></textarea>
+        </div>
+        <div class="form-group full">
+          <label class="field-label">URL da imagem</label>
+          <input type="text" id="pf_image" placeholder="https://...">
+        </div>
+        <div class="form-group">
+          <label class="field-label">Badge</label>
+          <select id="pf_badge">
+            <option value="">Nenhum</option>
+            <option value="bestseller">Mais vendido</option>
+            <option value="promo">Promoção</option>
+            <option value="new">Novo</option>
+          </select>
+        </div>
+      </div>
+      <div class="checkbox-row"><input type="checkbox" id="pf_active"> <label>Disponível no cardápio</label></div>
+      <div class="checkbox-row"><input type="checkbox" id="pf_popular"> <label>Marcar como "Mais vendido" (dashboard/vitrine)</label></div>
+      <div class="admin-modal-actions">
+        <button type="button" class="btn btn-outline btn-block" id="cancelProductFormBtn">Cancelar</button>
+        <button type="submit" class="btn btn-primary btn-block">Salvar produto</button>
+      </div>
+    </form>
+    <button type="button" class="close-modal" id="closeProductFormBtn" style="position:absolute;top:16px;right:16px;background:var(--gray-bg);"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+</div>
+
+<div class="toast-wrap" id="toastWrap"></div>
+
+<script src="js/products-data.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/admin.js"></script>
+</body>
+</html>

@@ -1,0 +1,530 @@
+<!DOCTYPE html>
+<html lang="pt-BR">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Galcid's Lanches | Os melhores lanches de Rochedo - MS</title>
+<meta name="description" content="Cardápio digital da Galcid's Lanches em Rochedo - MS. Pizzas, lanches, porções, pratos executivos, marmitas e bebidas. Peça agora pelo WhatsApp!">
+
+<!-- Fonts -->
+<link rel="preconnect" href="https://fonts.googleapis.com">
+<link href="https://fonts.googleapis.com/css2?family=Fraunces:wght@600;700;800&family=Poppins:wght@400;500;600;700;800&display=swap" rel="stylesheet">
+<!-- Font Awesome -->
+<link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.1/css/all.min.css">
+<!-- Styles -->
+<link rel="stylesheet" href="css/styles.css">
+<link rel="icon" href="data:image/svg+xml,<svg xmlns=%22http://www.w3.org/2000/svg%22 viewBox=%220 0 100 100%22><text y=%22.9em%22 font-size=%2290%22>🍔</text></svg>">
+</head>
+<body>
+
+<!-- ===================== HEADER ===================== -->
+<header class="header" id="siteHeader">
+  <div class="container">
+    <a href="#home" class="logo">
+      <div class="logo-badge">G</div>
+      <div class="logo-text">
+        <strong>Galcid's Lanches</strong>
+        <span>ROCHEDO • MS</span>
+      </div>
+    </a>
+
+    <nav class="nav-links">
+      <a href="#home">Início</a>
+      <a href="#sobre">Sobre</a>
+      <a href="#cardapio">Cardápio</a>
+      <a href="#avaliacoes">Avaliações</a>
+      <a href="#galeria">Galeria</a>
+      <a href="#localizacao">Localização</a>
+    </nav>
+
+    <div class="header-actions">
+      <button class="icon-btn" id="cartBtn" aria-label="Abrir carrinho">
+        <i class="fa-solid fa-basket-shopping"></i>
+        <span class="cart-count">0</span>
+      </button>
+      <button class="icon-btn menu-toggle" id="menuToggle" aria-label="Abrir menu">
+        <i class="fa-solid fa-bars"></i>
+      </button>
+    </div>
+  </div>
+</header>
+
+<!-- Mobile nav -->
+<div class="mobile-nav-overlay" id="mobileNavOverlay"></div>
+<nav class="mobile-nav" id="mobileNav">
+  <a href="#home">Início</a>
+  <a href="#sobre">Sobre</a>
+  <a href="#cardapio">Cardápio</a>
+  <a href="#avaliacoes">Avaliações</a>
+  <a href="#galeria">Galeria</a>
+  <a href="#localizacao">Localização</a>
+  <a href="admin.html" style="color:var(--blue);">Painel Admin</a>
+</nav>
+
+<!-- ===================== HERO ===================== -->
+<section class="hero" id="home">
+  <div class="hero-bg"></div>
+  <div class="hero-overlay"></div>
+  <div class="hero-blob"></div>
+
+  <div class="container">
+    <div class="hero-content">
+      <span class="hero-tag"><i class="fa-solid fa-fire"></i> Peça pelo WhatsApp em segundos</span>
+      <h1>Os melhores <span>lanches</span> de Rochedo.</h1>
+      <p class="lead">Lanches, Pizzas, Porções, Pratos Executivos e muito mais. Sabor de verdade, entregue com rapidez até a sua casa.</p>
+      <div class="hero-actions">
+        <a href="#cardapio" class="btn btn-primary"><i class="fa-solid fa-burger"></i> Fazer Pedido</a>
+        <a href="#cardapio" class="btn btn-secondary"><i class="fa-solid fa-book-open"></i> Ver Cardápio</a>
+      </div>
+
+      <div class="hero-stats">
+        <div class="hero-stat"><i class="fa-solid fa-award"></i><strong>+10 anos servindo Rochedo</strong></div>
+        <div class="hero-stat"><i class="fa-solid fa-motorcycle"></i><strong>Delivery rápido</strong></div>
+        <div class="hero-stat"><i class="fa-solid fa-leaf"></i><strong>Produtos frescos</strong></div>
+        <div class="hero-stat"><i class="fa-solid fa-star"></i><strong>Atendimento de qualidade</strong></div>
+      </div>
+    </div>
+
+    <div class="hero-gallery">
+      <img class="g1" src="https://images.unsplash.com/photo-1568901346375-23c9450c58cd?auto=format&fit=crop&w=700&q=80" alt="Hambúrguer artesanal Galcid's">
+      <img class="g2" src="https://images.unsplash.com/photo-1513104890138-7c749659a591?auto=format&fit=crop&w=500&q=80" alt="Pizza Galcid's">
+      <img class="g3" src="https://images.unsplash.com/photo-1573080496219-bb080dd4f877?auto=format&fit=crop&w=500&q=80" alt="Porção de batata frita">
+      <div class="float-card">
+        <i class="fa-solid fa-stopwatch"></i>
+        <div><strong>~35 min</strong><span>Tempo médio de entrega</span></div>
+      </div>
+    </div>
+  </div>
+
+  <div class="scroll-cue"><i class="fa-solid fa-chevron-down"></i></div>
+</section>
+
+<!-- ===================== SOBRE ===================== -->
+<section class="about section" id="sobre">
+  <div class="container">
+    <div class="about-media reveal">
+      <img src="https://images.unsplash.com/photo-1552566626-52f8b828add9?auto=format&fit=crop&w=700&q=80" alt="Interior da Galcid's Lanches">
+      <div class="about-media-badge">
+        <strong>10+</strong>
+        <span>Anos de tradição</span>
+      </div>
+    </div>
+    <div class="about-content reveal reveal-delay-1">
+      <span class="eyebrow"><i class="fa-solid fa-heart"></i> Nossa história</span>
+      <h2>Feito com carinho, servido com orgulho.</h2>
+      <p>Há mais de 10 anos, a <strong>Galcid's Lanches</strong> é sinônimo de sabor e qualidade em Rochedo - MS. Nascemos do sonho de servir comida boa, feita na hora, com ingredientes selecionados e muito capricho em cada detalhe.</p>
+      <p>Hoje oferecemos um cardápio completo: <strong>lanches artesanais</strong>, <strong>pizzas</strong> saborosas, <strong>porções</strong> fartas, <strong>pratos executivos</strong>, <strong>marmitas</strong>, <strong>bebidas</strong> geladas e muito mais — tudo isso com <strong>delivery rápido</strong> direto na sua casa.</p>
+      <div class="about-tags">
+        <span class="about-tag"><i class="fa-solid fa-pizza-slice"></i> Pizzas</span>
+        <span class="about-tag"><i class="fa-solid fa-burger"></i> Lanches</span>
+        <span class="about-tag"><i class="fa-solid fa-drumstick-bite"></i> Porções</span>
+        <span class="about-tag"><i class="fa-solid fa-utensils"></i> Pratos Executivos</span>
+        <span class="about-tag"><i class="fa-solid fa-champagne-glasses"></i> Bebidas</span>
+        <span class="about-tag"><i class="fa-solid fa-motorcycle"></i> Delivery</span>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== BANNER PROMOCIONAL ===================== -->
+<section class="section-sm">
+  <div class="container">
+    <div class="promo-banner reveal">
+      <div class="promo-banner-content">
+        <span class="eyebrow"><i class="fa-solid fa-tag"></i> Promoção da semana</span>
+        <h3>Use o cupom <span class="text-gold">GALCID10</span> e ganhe 10% de desconto</h3>
+        <p>Válido para pedidos feitos pelo nosso cardápio online. Aplique o cupom direto no carrinho!</p>
+        <a href="#cardapio" class="btn btn-primary">Aproveitar agora</a>
+      </div>
+      <div class="promo-banner-visual">🍕🍔🍟</div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CARDÁPIO ===================== -->
+<section class="menu section" id="cardapio">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><i class="fa-solid fa-book-open"></i> Cardápio online</span>
+      <h2>Monte seu pedido</h2>
+      <p>Escolha entre pizzas, lanches, porções, pratos executivos e muito mais. Adicione ao carrinho e finalize pelo WhatsApp.</p>
+    </div>
+  </div>
+
+  <div class="menu-toolbar">
+    <div class="container">
+      <div class="search-box">
+        <i class="fa-solid fa-magnifying-glass"></i>
+        <input type="text" id="menuSearch" placeholder="Buscar no cardápio... (ex: pizza, x-tudo, suco)">
+      </div>
+      <div class="filter-bar" id="filterBar"></div>
+    </div>
+  </div>
+
+  <div class="container">
+    <div class="product-grid" id="productGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== MAIS VENDIDOS ===================== -->
+<section class="bestsellers section" id="mais-vendidos">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><i class="fa-solid fa-fire"></i> Favoritos da galera</span>
+      <h2>Mais vendidos</h2>
+      <p>Os queridinhos que fazem o maior sucesso entre nossos clientes.</p>
+    </div>
+    <div class="bestseller-scroll" id="bestsellerScroll"></div>
+  </div>
+</section>
+
+<!-- ===================== AVALIAÇÕES ===================== -->
+<section class="testimonials section" id="avaliacoes">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><i class="fa-solid fa-star"></i> Depoimentos</span>
+      <h2>O que dizem sobre a gente</h2>
+      <p>A satisfação de quem já pediu é a nossa melhor propaganda.</p>
+    </div>
+    <div class="testimonial-grid" id="testimonialGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== GALERIA ===================== -->
+<section class="gallery section" id="galeria">
+  <div class="container">
+    <div class="section-head reveal">
+      <span class="eyebrow"><i class="fa-solid fa-images"></i> Galeria</span>
+      <h2>Um gostinho do que preparamos</h2>
+      <p>Fotos reais dos nossos produtos e do nosso ambiente.</p>
+    </div>
+    <div class="gallery-grid" id="galleryGrid"></div>
+  </div>
+</section>
+
+<!-- ===================== LOCALIZAÇÃO / HORÁRIO ===================== -->
+<section class="location section" id="localizacao">
+  <div class="container">
+    <div class="location-card reveal" id="mapCard">
+      <button class="map-placeholder" id="mapPlaceholder" type="button">
+        <i class="fa-solid fa-map-location-dot"></i>
+        <strong>Ver localização no mapa</strong>
+        <span>Toque para carregar o mapa interativo</span>
+      </button>
+    </div>
+    <div class="location-card hours-card reveal reveal-delay-1">
+      <h3><i class="fa-solid fa-clock"></i> Horário de funcionamento</h3>
+      <ul class="hours-list" id="hoursList"></ul>
+      <span class="status-open" id="openStatus"><i class="fa-solid fa-circle"></i> Aberto agora</span>
+
+      <div class="contact-info">
+        <a href="tel:" id="callLink"><i class="fa-solid fa-phone"></i> <span class="phone-display">(67) 99999-9999</span></a>
+        <a href="#" id="waFooterLink" target="_blank"><i class="fa-brands fa-whatsapp"></i> WhatsApp para pedidos</a>
+        <a href="https://instagram.com" target="_blank" rel="noopener"><i class="fa-brands fa-instagram"></i> @galcidslanches</a>
+        <a href="#"><i class="fa-solid fa-location-dot"></i> Rochedo - MS</a>
+      </div>
+    </div>
+  </div>
+</section>
+
+<!-- ===================== CTA FINAL ===================== -->
+<section class="cta-final">
+  <div class="container reveal">
+    <h2>Bateu aquela fome? 🍔</h2>
+    <p>Faça seu pedido agora mesmo e receba em pouco tempo, quentinho e delicioso.</p>
+    <a href="#cardapio" class="btn btn-blue btn-block" style="max-width:320px;margin:0 auto;">
+      <i class="fa-solid fa-basket-shopping"></i> Fazer meu pedido
+    </a>
+  </div>
+</section>
+
+<!-- ===================== FOOTER ===================== -->
+<footer class="footer">
+  <div class="container">
+    <div>
+      <div class="footer-logo">
+        <div class="logo-badge">G</div>
+        <strong>Galcid's Lanches</strong>
+      </div>
+      <p class="desc">Os melhores lanches, pizzas, porções e pratos executivos de Rochedo - MS. Peça online e receba rapidinho na sua casa.</p>
+      <div class="footer-social">
+        <a href="https://instagram.com" target="_blank" rel="noopener" aria-label="Instagram"><i class="fa-brands fa-instagram"></i></a>
+        <a href="#" id="waFloatFooter" target="_blank" aria-label="WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+        <a href="https://facebook.com" target="_blank" rel="noopener" aria-label="Facebook"><i class="fa-brands fa-facebook-f"></i></a>
+      </div>
+    </div>
+    <div>
+      <h5>Navegação</h5>
+      <ul>
+        <li><a href="#sobre">Sobre nós</a></li>
+        <li><a href="#cardapio">Cardápio</a></li>
+        <li><a href="#avaliacoes">Avaliações</a></li>
+        <li><a href="#localizacao">Localização</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Categorias</h5>
+      <ul>
+        <li><a href="#cardapio" data-filter-link="pizzas">Pizzas</a></li>
+        <li><a href="#cardapio" data-filter-link="lanches">Lanches</a></li>
+        <li><a href="#cardapio" data-filter-link="porcoes">Porções</a></li>
+        <li><a href="#cardapio" data-filter-link="bebidas">Bebidas</a></li>
+      </ul>
+    </div>
+    <div>
+      <h5>Contato</h5>
+      <ul>
+        <li><i class="fa-solid fa-location-dot"></i> Rochedo - MS</li>
+        <li><span class="phone-display">(67) 99999-9999</span></li>
+        <li>Aberto de terça a domingo</li>
+      </ul>
+    </div>
+  </div>
+  <div class="container footer-bottom">
+    <span>© <span id="currentYear"></span> Galcid's Lanches. Todos os direitos reservados.</span>
+    <span>Feito com <i class="fa-solid fa-heart" style="color:var(--red);"></i> em Rochedo - MS · <a href="admin.html">Painel Admin</a></span>
+  </div>
+</footer>
+
+<!-- ===================== BOTÕES FLUTUANTES ===================== -->
+<div class="floating-actions">
+  <button class="fab back-to-top" id="backToTop" aria-label="Voltar ao topo"><i class="fa-solid fa-arrow-up"></i></button>
+  <a href="#" id="callLink2" class="fab fab-call" aria-label="Ligar"><i class="fa-solid fa-phone"></i></a>
+  <a href="#" id="waFloatBtn" target="_blank" class="fab fab-whatsapp" aria-label="Pedir pelo WhatsApp"><i class="fa-brands fa-whatsapp"></i></a>
+</div>
+
+<!-- ===================== TOASTS ===================== -->
+<div class="toast-wrap" id="toastWrap"></div>
+
+<!-- ===================== CARRINHO LATERAL ===================== -->
+<div class="cart-overlay" id="cartOverlay"></div>
+<aside class="cart-drawer" id="cartDrawer">
+  <div class="cart-header">
+    <h3><i class="fa-solid fa-basket-shopping"></i> Seu carrinho</h3>
+    <button class="close-cart" id="closeCartBtn"><i class="fa-solid fa-xmark"></i></button>
+  </div>
+  <div class="cart-items" id="cartItems"></div>
+  <div class="cart-footer">
+    <div class="free-delivery-hint hidden" id="freeDeliveryHint"></div>
+    <div class="coupon-row">
+      <input type="text" id="couponInput" placeholder="Cupom de desconto">
+      <button class="btn btn-outline btn-sm" id="applyCouponBtn">Aplicar</button>
+    </div>
+    <div class="coupon-msg" id="couponMsg"></div>
+
+    <div class="summary-row"><span>Subtotal</span><strong id="cartSubtotal">R$ 0,00</strong></div>
+    <div class="summary-row hidden" id="cartDiscountRow"><span>Desconto</span><strong id="cartDiscount">R$ 0,00</strong></div>
+    <div class="summary-row"><span>Taxa de entrega</span><strong id="cartDeliveryFee">R$ 0,00</strong></div>
+    <div class="summary-row total"><span>Total</span><strong id="cartTotal">R$ 0,00</strong></div>
+
+    <button class="btn btn-primary btn-block" id="checkoutBtn" disabled>
+      <i class="fa-solid fa-circle-check"></i> Finalizar Pedido
+    </button>
+  </div>
+</aside>
+
+<!-- ===================== MODAL DE PRODUTO ===================== -->
+<div class="modal-overlay" id="productModalOverlay">
+  <div class="product-modal">
+    <button class="close-modal"><i class="fa-solid fa-xmark"></i></button>
+    <div class="product-modal-img">
+      <img id="modalImg" src="" alt="">
+    </div>
+    <div class="product-modal-body">
+      <h3 id="modalName"></h3>
+      <p class="desc" id="modalDesc"></p>
+      <span class="price" id="modalPrice"></span>
+
+      <label class="field-label">Quantidade</label>
+      <div class="qty-control">
+        <button id="qtyMinus"><i class="fa-solid fa-minus"></i></button>
+        <span id="modalQty">1</span>
+        <button id="qtyPlus"><i class="fa-solid fa-plus"></i></button>
+        <button class="fav-btn" id="modalFav" style="margin-left:auto;position:static;" aria-label="Favoritar">
+          <i class="fa-regular fa-heart"></i>
+        </button>
+      </div>
+
+      <label class="field-label">Observações (opcional)</label>
+      <textarea id="modalNotes" placeholder="Ex: sem cebola, ponto da carne, retirar alface..."></textarea>
+
+      <button class="btn btn-primary btn-block" id="modalAddBtn">
+        <i class="fa-solid fa-basket-shopping"></i> Adicionar ao carrinho
+      </button>
+    </div>
+  </div>
+</div>
+
+<!-- ===================== MODAL DE CHECKOUT ===================== -->
+<div class="modal-overlay" id="checkoutModalOverlay">
+  <div class="product-modal checkout-modal" style="grid-template-columns: 1fr;">
+    <button class="close-modal"><i class="fa-solid fa-xmark"></i></button>
+
+    <div class="checkout-steps" id="checkoutSteps">
+      <div class="step active"></div>
+      <div class="step"></div>
+      <div class="step"></div>
+    </div>
+
+    <form id="checkoutForm" onsubmit="return false;">
+      <div class="checkout-body" id="checkoutBody">
+
+        <!-- STEP 1: Dados e entrega -->
+        <div id="checkoutStep1">
+          <h3>Seus dados</h3>
+          <div class="form-grid">
+            <div class="form-group full">
+              <label class="field-label">Nome completo</label>
+              <input type="text" id="custName" placeholder="Seu nome">
+              <span class="form-error">Informe seu nome.</span>
+            </div>
+            <div class="form-group full">
+              <label class="field-label">Telefone / WhatsApp</label>
+              <input type="tel" id="custPhone" placeholder="(67) 90000-0000">
+              <span class="form-error">Informe um telefone válido.</span>
+            </div>
+          </div>
+
+          <label class="field-label">Forma de entrega</label>
+          <div class="option-cards">
+            <div class="option-card selected" data-delivery-type="delivery">
+              <i class="fa-solid fa-motorcycle"></i>
+              <strong>Delivery</strong>
+              <span>Receba em casa</span>
+            </div>
+            <div class="option-card" data-delivery-type="pickup">
+              <i class="fa-solid fa-store"></i>
+              <strong>Retirada</strong>
+              <span>Busque no local</span>
+            </div>
+          </div>
+
+          <div id="addressFields">
+            <div class="form-grid" style="margin-top:16px;">
+              <div class="form-group full">
+                <label class="field-label">Endereço</label>
+                <input type="text" id="custAddress" placeholder="Rua / Avenida">
+                <span class="form-error">Informe o endereço.</span>
+              </div>
+              <div class="form-group">
+                <label class="field-label">Número</label>
+                <input type="text" id="custNumber" placeholder="Nº">
+                <span class="form-error">Informe o número.</span>
+              </div>
+              <div class="form-group">
+                <label class="field-label">Bairro</label>
+                <input type="text" id="custNeighborhood" placeholder="Bairro">
+                <span class="form-error">Informe o bairro.</span>
+              </div>
+              <div class="form-group">
+                <label class="field-label">Complemento</label>
+                <input type="text" id="custComplement" placeholder="Apto, casa, ponto de referência">
+              </div>
+              <div class="form-group">
+                <label class="field-label">Cidade</label>
+                <input type="text" id="custCity" value="Rochedo - MS">
+                <span class="form-error">Informe a cidade.</span>
+              </div>
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 2: Pagamento -->
+        <div id="checkoutStep2" class="hidden">
+          <h3>Forma de pagamento</h3>
+          <div class="pay-options">
+            <div class="option-card selected" data-pay="pix">
+              <i class="fa-solid fa-qrcode"></i><strong>Pix</strong>
+            </div>
+            <div class="option-card" data-pay="dinheiro">
+              <i class="fa-solid fa-money-bill-wave"></i><strong>Dinheiro</strong>
+            </div>
+            <div class="option-card" data-pay="cartao">
+              <i class="fa-solid fa-credit-card"></i><strong>Cartão</strong>
+            </div>
+          </div>
+
+          <div class="pix-qr-block hidden" id="pixQrBlock">
+            <div class="pix-qr-box">
+              <img id="pixQrImg" src="" alt="QR Code Pix para pagamento">
+              <div class="pix-qr-info">
+                <strong>Escaneie para pagar via Pix</strong>
+                <span>Valor: <strong id="pixQrAmount"></strong></span>
+                <div class="pix-code-row">
+                  <input type="text" id="pixCode" readonly aria-label="Código Pix copia e cola">
+                  <button type="button" class="btn btn-outline btn-sm" id="copyPixBtn"><i class="fa-solid fa-copy"></i> Copiar</button>
+                </div>
+                <p class="pix-hint">Após pagar, toque em Continuar. O recibo do pedido será enviado automaticamente para o WhatsApp da loja.</p>
+              </div>
+            </div>
+          </div>
+
+          <div class="change-row" id="changeRow">
+            <label class="field-label">Precisa de troco?</label>
+            <div class="radio-inline">
+              <label><input type="radio" name="needsChange" value="sim"> Sim</label>
+              <label><input type="radio" name="needsChange" value="nao"> Não</label>
+            </div>
+            <div class="form-group hidden" id="changeAmountWrap">
+              <label class="field-label">Troco para quanto?</label>
+              <input type="text" id="changeAmount" placeholder="Ex: R$ 100,00">
+            </div>
+          </div>
+        </div>
+
+        <!-- STEP 3: Revisão -->
+        <div id="checkoutStep3" class="hidden">
+          <h3>Revise seu pedido</h3>
+          <div class="order-review" id="orderReview"></div>
+          <p style="font-size:0.85rem;color:var(--ink-soft);">Ao confirmar, seu pedido será enviado automaticamente para o WhatsApp da Galcid's Lanches.</p>
+        </div>
+
+        <!-- Sucesso -->
+        <div id="orderSuccess" class="order-success hidden">
+          <div class="icon-success"><i class="fa-solid fa-check"></i></div>
+          <h3>Pedido enviado! 🎉</h3>
+          <p>Seu pedido foi encaminhado para o WhatsApp da Galcid's Lanches. Confirme o envio por lá para finalizarmos seu preparo.</p>
+          <button class="btn btn-primary" id="startNewOrderBtn">Fazer novo pedido</button>
+        </div>
+      </div>
+
+      <div class="checkout-footer" id="checkoutFooter">
+        <button type="button" class="btn btn-outline hidden" id="checkoutBackBtn">Voltar</button>
+        <button type="button" class="btn btn-blue btn-block" id="checkoutNextBtn">Continuar</button>
+        <button type="button" class="btn btn-blue btn-block hidden" id="checkoutPayBtn">Continuar</button>
+        <button type="button" class="btn btn-primary btn-block hidden" id="checkoutSubmitBtn">
+          <i class="fa-brands fa-whatsapp"></i> Enviar pedido pelo WhatsApp
+        </button>
+      </div>
+    </form>
+  </div>
+</div>
+
+<!-- Scripts -->
+<script src="js/products-data.js"></script>
+<script src="js/settings.js"></script>
+<script src="js/cart.js"></script>
+<script src="js/menu.js"></script>
+<script src="js/pix.js"></script>
+<script src="js/checkout.js"></script>
+<script src="js/main.js"></script>
+<script>
+  // Links do rodapé/menu que filtram categorias no cardápio
+  document.addEventListener('click', (e) => {
+    const link = e.target.closest('[data-filter-link]');
+    if (!link) return;
+    e.preventDefault();
+    menuState.filter = link.dataset.filterLink;
+    renderFilterBar();
+    renderMenuGrid();
+    document.getElementById('cardapio')?.scrollIntoView({ behavior: 'smooth' });
+  });
+  document.getElementById('callLink2')?.addEventListener('click', (e) => {
+    e.preventDefault();
+    window.location.href = `tel:+${getSettings().whatsappNumber}`;
+  });
+  const waFooterFloat = document.getElementById('waFloatFooter');
+  if (waFooterFloat) waFooterFloat.href = `https://wa.me/${getSettings().whatsappNumber}`;
+</script>
+</body>
+</html>
